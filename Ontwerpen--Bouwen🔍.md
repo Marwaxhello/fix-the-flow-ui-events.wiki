@@ -52,5 +52,32 @@ Code css: https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets
 
 Code js:  https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets/script/main.js#L65-L73
 
+## 7. The 
+Hier heb ik de button animatie "dropdown" gebruikt. Om dit te activeren moet de gebruiker op de button te hoveren. Als je hier op clickt valt de button naar beneden en komt na .2 seconden weer omhoog.
+
+Code css: https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets/style/style.css#L239-L271
+
+Code js:  https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets/script/main.js#L75-L83
+
+## 8. Flow
+De animatie button "color switch/flik aka change" heb ik bij deze button gebruikt. Om dit te activeren moet de gebruiker op de button te hoveren. Bij het clicken van deze button gaat het een kleur flikkeren.
+
+Code css: https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets/style/style.css#L273-L297
+
+Code js:  https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets/script/main.js#L85-L93
+
+## 9. User
+Bij de voorlaatste Button heb ik de button animatie "Form" gebruikt. Om dit te activeren moet de gebruiker op de button te hoveren. Als je hier op clickt verandert de vorm van de button van bolle randjes naar wat scherpere randjes.
+
+Code css: https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets/style/style.css#L299-L310
+
+Code js:  https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets/script/main.js#L95-L103
+
+## 10. Inrerface
+En bij de laatste button heb ik de animatie button "Slidecolor" gebruikt. Om dit te activeren moet de gebruiker op de button te hoveren. Als er hierop wordt geclickt verandert de button naar een blauwe kleur.
+
+Code css: https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets/style/style.css#L312-L326
+
+Code js:  https://github.com/Marwaxhello/fix-the-flow-ui-events/blob/main/assets/script/main.js#L105-L113
 
 
